@@ -1,0 +1,12 @@
+# Generated configuration contains machine-specific file:// URLs.
+lab.cordis.yml
+
+# DSH profile, logs, reports, and intentionally persistent lab artifacts.
+state/
+
+# Local dependency and editor artifacts.
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db
+TEST-RESULTS-zh.md
